@@ -24,19 +24,19 @@ import "./styles.css";
  * If you don't have one of the social sites listed, leave it as an empty string.
  */
 const siteProps = {
-  name: "Alexandrie Grenier",
-  title: "Web Designer & Content Creator",
-  email: "alex@example.com",
-  gitHub: "microsoft",
-  instagram: "microsoft",
-  linkedIn: "satyanadella",
-  medium: "",
+  name: "Mohamed Abdel-Samie",
+  title: "Software Engineer & Laravel Developer",
+  email: "esmaelm885@gmail.com",
+  gitHub: "mo-abdel-samie",
+  instagram: "mohamedabdel-samie",
+  linkedIn: "mo-abdel-samie",
+  medium: "mohamed-abdel-samie",
   twitter: "microsoft",
-  youTube: "Code",
+  youTube: "mohamed-abdel-samie",
 };
 
-const primaryColor = "#4E567E";
-const secondaryColor = "#D2F1E4";
+const primaryColor = "#e1bb5a";
+const secondaryColor = "#3b3b3b";
 
 const App = () => {
   return (
