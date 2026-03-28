@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Educator JS Codespace Template",
   "source": "src/index.html",
-  "homepage": "https://github.com/mo-abdel-samie/my-portfolio-with-codespaces",
+  "homepage": "https://mo-abdel-samie.github.io/my-portfolio-with-codespaces",
   "scripts": {
     "start": "parcel",
     "build": "parcel build",
